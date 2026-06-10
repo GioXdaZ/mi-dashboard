@@ -37,13 +37,12 @@
   }
 
   &__logo {
-    font-size: 1.5rem;
+    font-family:fantasy;
+    font-size: 3rem;
     font-weight: bold;
     text-align: center;
+    color: v.$texto-principal;
 
-    @include m.responsive(v.$breakpoint-movil) {
-      font-size: 1.2rem;
-    }
   }
 
   &__nav {
