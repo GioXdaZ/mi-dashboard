@@ -1,0 +1,7 @@
+@use '../abstracts/variables' as v;
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: v.$fondo-pagina;
+  color: v.$texto-principal;
+}

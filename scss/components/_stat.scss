@@ -1,0 +1,38 @@
+@use '../abstracts/mixins' as m;
+@use '../abstracts/variables' as v;
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: v.$espaciado;
+    margin-bottom: (v.$espaciado * 2);
+
+    .stat {
+        flex: 1;
+        min-width: 150px;
+        background: v.$fondo-card;
+        border-radius: v.$radio;
+        padding: v.$espaciado;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        text-align: center;
+        transition: transform 0.2s, box-shadow 0.2s;
+
+        &:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        &__label {
+            font-size: 0.85rem;
+            color: #64748b;
+            margin-bottom: 0.25rem;
+        }
+
+        &__valor {
+            font-size: 1.75rem;
+            font-weight: bold;
+            color: v.$texto-principal;
+            margin: 0.25rem 0;
+        }
+    }
+}

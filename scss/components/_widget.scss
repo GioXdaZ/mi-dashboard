@@ -1,0 +1,30 @@
+@use '../abstracts/variables' as v;
+
+.widget {
+  background: v.$fondo-card;
+  border-radius: v.$radio;
+  padding: v.$espaciado;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  margin: (v.$espaciado * 2) auto;
+  max-width: 900px;
+  width: 100%;
+
+  &__titulo {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: v.$espaciado;
+    color: v.$texto-principal;
+  }
+
+  &__lista {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #e2e8f0;
+      color: v.$texto-principal;
+    }
+  }
+}

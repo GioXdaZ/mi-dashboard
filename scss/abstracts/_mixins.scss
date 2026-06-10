@@ -1,0 +1,16 @@
+@use 'variables' as v;
+
+@mixin badge($color-fondo) {
+    background: $color-fondo;
+    color: v.$fondo-card;
+    padding: 0.25rem 0.5rem;
+    border-radius: v.$radio;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+@mixin responsive($breakpoint) {
+    @media (max-width: $breakpoint) {
+        @content;
+    }
+}

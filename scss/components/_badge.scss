@@ -1,0 +1,14 @@
+@use '../abstracts/mixins' as m;
+@use '../abstracts/variables' as v;
+
+.badge--exito {
+    @include m.badge(v.$exito)
+}
+
+.badge--alerta {
+    @include m.badge(v.$alerta)
+}
+
+.badge--error {
+    @include m.badge(v.$error)
+}

@@ -1,0 +1,30 @@
+@use '../abstracts/variables' as v;
+
+.panel {
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    overflow-x: auto;
+    
+
+    &__th,
+    &__td {
+        padding: v.$espaciado;
+        text-align: left;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    &__th {
+        background: #f8fafc;
+        font-weight: 600;
+    }
+
+    &__td {
+        background: #f1f5f9;
+    }
+}
